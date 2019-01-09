@@ -4,4 +4,4 @@ Welcome to the HonamLoveYou.github.io wiki!
 
 [灌籃高手](SLAMDUNK)
 
-[進攻](attack)
+[進攻](進攻)
